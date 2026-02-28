@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedro Rotta | Python Developer & Software Engineer</title>
+  <script>
+    (function(){try{var t=localStorage.getItem('portfolioTheme');if(t==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="#inicio" class="nav-logo">PR</a>
+      <ul class="nav-links">
+        <li><a href="#inicio" data-i18n="nav.inicio">Inicio</a></li>
+        <li><a href="#sobre-mi" data-i18n="nav.sobre">Sobre mí</a></li>
+        <li><a href="#habilidades" data-i18n="nav.habilidades">Habilidades</a></li>
+        <li><a href="#experiencia" data-i18n="nav.experiencia">Experiencia</a></li>
+        <li><a href="#proyectos" data-i18n="nav.proyectos">Proyectos</a></li>
+        <li><a href="#contacto" data-i18n="nav.contacto">Contacto</a></li>
+      </ul>
+      <label class="theme-toggle" for="themeCheck" aria-label="Cambiar tema claro/oscuro">
+        <input type="checkbox" class="theme-toggle-input" id="themeCheck" aria-hidden="true">
+        <span class="theme-toggle-track">
+          <span class="theme-toggle-icon theme-toggle-sun" aria-hidden="true">☀️</span>
+          <span class="theme-toggle-icon theme-toggle-moon" aria-hidden="true">🌙</span>
+        </span>
+      </label>
+      <button type="button" class="lang-toggle" id="langBtn" aria-label="Switch to English" title="English">EN</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <div class="hero-image-wrap">
+          <img src="assets/perfil-pedro-rotta.jpg" alt="Pedro Rotta - Python Developer" class="hero-image">
+        </div>
+        <div class="hero-text">
+          <h1>Pedro Rotta</h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">Python Developer | Software Engineer</p>
+          <p class="hero-location" data-i18n="hero.location">Perú – Open to Remote</p>
+          <p class="hero-summary" data-i18n="hero.summary">
+            Desarrollador Python enfocado en software, datos e IA, con formación en ingeniería y experiencia en desarrollo de aplicaciones,
+            análisis de datos y docencia universitaria. Especializado en Python, SQL, JavaScript y tecnologías para ML y web.
+          </p>
+          <div class="hero-buttons">
+            <a href="#contacto" class="btn btn-primary" data-i18n="hero.contactar">Contactar</a>
+            <a href="https://www.linkedin.com/in/pedrorotta" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-i18n="about.title">Sobre mí</h2>
+        <div class="about-grid">
+          <p class="about-text" data-i18n="about.text">
+            Ingeniero con experiencia liderando equipos de software y coordinando proyectos de punta a punta.
+            He trabajado como CTO, profesor de programación y fundador de proyectos tecnológicos.
+            Enfoque en algoritmos, resolución de problemas y fundamentos de IA, con gran capacidad de aprendizaje
+            y adaptación en entornos profesionales y remotos.
+          </p>
+          <div class="about-highlights">
+            <ul>
+              <li data-i18n="about.li1">Ingeniería Mecánico-Eléctrica, Universidad de Piura</li>
+              <li data-i18n="about.li2">Maestría en Ingeniería de Software (en curso)</li>
+              <li data-i18n="about.li3">Maestría en Sistemas Electrónicos (en curso)</li>
+              <li data-i18n="about.li4">Inglés: Intermedio–Avanzado (lectura y comunicación técnica)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="skills.title">Habilidades técnicas</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3 data-i18n="skills.s1_title">Lenguajes</h3>
+            <p data-i18n="skills.s1_text">Python, SQL, JavaScript, C# (básico)</p>
+          </div>
+          <div class="skill-card">
+            <h3 data-i18n="skills.s2_title">Web</h3>
+            <p data-i18n="skills.s2_text">HTML, CSS</p>
+          </div>
+          <div class="skill-card">
+            <h3 data-i18n="skills.s3_title">Software y datos</h3>
+            <p data-i18n="skills.s3_text">Desarrollo de software, análisis de datos, algoritmos, resolución de problemas</p>
+          </div>
+          <div class="skill-card">
+            <h3 data-i18n="skills.s4_title">IA y analítica</h3>
+            <p data-i18n="skills.s4_text">Fundamentos de Machine Learning, LSTM (nivel académico)</p>
+          </div>
+          <div class="skill-card">
+            <h3 data-i18n="skills.s5_title">Herramientas</h3>
+            <p data-i18n="skills.s5_text">Git, AWS (básico), sistemas ERP (Banner – nivel funcional)</p>
+          </div>
+        </div>
+        <div class="skills-actions">
+          <button type="button" class="btn btn-outline" id="btnToggleSkills" data-i18n="skills.btn_show">Ver resumen</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-i18n="exp.title">Experiencia profesional</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3 data-i18n="exp.j1_title">Profesor de Ciencias de la Computación / Programación</h3>
+              <p class="timeline-place" data-i18n="exp.j1_place">Universidad de Piura – Perú</p>
+              <p class="timeline-date" data-i18n="exp.j1_date">Marzo 2022 – Diciembre 2024</p>
+              <ul>
+                <li data-i18n="exp.j1_li1">Enseñanza de Python, SQL, JavaScript, HTML y CSS a estudiantes de pregrado</li>
+                <li data-i18n="exp.j1_li2">Diseño de ejercicios, tareas y proyectos prácticos</li>
+                <li data-i18n="exp.j1_li3">Mentoría en fundamentos de desarrollo de software</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3 data-i18n="exp.j2_title">CTO / Software Team Lead</h3>
+              <p class="timeline-place" data-i18n="exp.j2_place">TEDI Perú</p>
+              <p class="timeline-date" data-i18n="exp.j2_date">Enero 2020 – Junio 2022</p>
+              <ul>
+                <li data-i18n="exp.j2_li1">Liderazgo de equipos de desarrollo de software</li>
+                <li data-i18n="exp.j2_li2">Arquitectura de sistemas y decisiones técnicas</li>
+                <li data-i18n="exp.j2_li3">Coordinación de desarrolladores, plazos y entregas</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3 data-i18n="exp.j3_title">Fundador / Líder de Proyectos de Software</h3>
+              <p class="timeline-place" data-i18n="exp.j3_place">Artify Perú</p>
+              <p class="timeline-date" data-i18n="exp.j3_date">Febrero 2021 – Octubre 2023</p>
+              <ul>
+                <li data-i18n="exp.j3_li1">Desarrollo de soluciones basadas en software</li>
+                <li data-i18n="exp.j3_li2">Python y SQL para lógica backend y datos</li>
+                <li data-i18n="exp.j3_li3">Coordinación y entrega de proyectos de punta a punta</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <button type="button" class="btn btn-outline" id="btnExpandTimeline" data-i18n="exp.btn_expand">Expandir / contraer experiencia</button>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="proj.title">Proyectos recientes</h2>
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card" data-project="1">
+            <div class="project-image-placeholder">
+              <span class="project-icon">📚</span>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="proj.p1_title">Plataforma de ejercicios de programación</h3>
+              <p data-i18n="proj.p1_desc">Material y ejercicios para la enseñanza de Python, SQL y JavaScript en la Universidad de Piura. Incluye proyectos prácticos y guías de algoritmos.</p>
+              <p class="project-tech" data-i18n="proj.p1_tech">Python, SQL, JavaScript, HTML/CSS</p>
+              <button type="button" class="btn btn-small project-detail-btn" data-project="1" data-i18n="proj.vermas">Ver más</button>
+            </div>
+          </article>
+          <article class="project-card" data-project="2">
+            <div class="project-image-placeholder">
+              <span class="project-icon">🏗️</span>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="proj.p2_title">Arquitectura y mejora de plataforma</h3>
+              <p data-i18n="proj.p2_desc">Liderazgo técnico en TEDI Perú: definición de arquitectura, mejoras de rendimiento y coordinación de equipos para resultados de negocio.</p>
+              <p class="project-tech" data-i18n="proj.p2_tech">Arquitectura de software, liderazgo técnico</p>
+              <button type="button" class="btn btn-small project-detail-btn" data-project="2" data-i18n="proj.vermas">Ver más</button>
+            </div>
+          </article>
+          <article class="project-card" data-project="3">
+            <div class="project-image-placeholder">
+              <span class="project-icon">⚙️</span>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="proj.p3_title">Soluciones software end-to-end</h3>
+              <p data-i18n="proj.p3_desc">Desarrollo de soluciones con Python y SQL en Artify Perú: backend, manejo de datos y coordinación con clientes y equipos en entornos remotos.</p>
+              <p class="project-tech" data-i18n="proj.p3_tech">Python, SQL, coordinación de proyectos</p>
+              <button type="button" class="btn btn-small project-detail-btn" data-project="3" data-i18n="proj.vermas">Ver más</button>
+            </div>
+          </article>
+        </div>
+        <div id="projectModal" class="modal" role="dialog" aria-hidden="true">
+          <div class="modal-content">
+            <button type="button" class="modal-close" id="modalClose" aria-label="Cerrar" data-i18n-aria="modal.close">&times;</button>
+            <div id="projectModalBody"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section section-contact">
+      <div class="container">
+        <h2 class="section-title" data-i18n="contact.title">Contacto</h2>
+        <div class="contact-grid">
+          <a href="mailto:pedro.gabriel.rotta@gmail.com" class="contact-item">
+            <span class="contact-icon">✉️</span>
+            <span>pedro.gabriel.rotta@gmail.com</span>
+          </a>
+          <a href="tel:+51921340185" class="contact-item">
+            <span class="contact-icon">📞</span>
+            <span>+51 921 340 185</span>
+          </a>
+          <a href="https://www.linkedin.com/in/pedrorotta" target="_blank" rel="noopener" class="contact-item">
+            <span class="contact-icon">LinkedIn</span>
+            <span>linkedin.com/in/pedrorotta</span>
+          </a>
+        </div>
+        <button type="button" class="btn btn-primary" id="btnCopyEmail" data-i18n="contact.copy_email">Copiar email</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="currentYear"></span> Pedro Rotta. <span data-i18n="footer.text">Hecho con HTML, CSS y JavaScript.</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
